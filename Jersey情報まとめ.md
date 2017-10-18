@@ -22,5 +22,5 @@ GlassFish v3.0.1Jersey version 1.1.5
 GlassFish v4.0 Jersey version 2.1.88
 
 ■サンプルへ
-
+    helloworldから
 ■フィルタ処理へ
